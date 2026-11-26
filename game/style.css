@@ -1,0 +1,40 @@
+/* AERIE MAIL — page chrome: a dusk-blue frame around the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d1b26;
+  min-height: 100%;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px 10px 26px;
+  box-sizing: border-box;
+}
+#game {
+  width: min(1280px, 97vw);
+  height: auto;
+  border: 3px solid #3d5a6e;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  background: #7db8dd;
+}
+#hint {
+  color: #9fc3d6;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  margin: 12px 0 0;
+  text-align: center;
+}
+/* Capture mode (?shot=1): the canvas fills the window edge to edge so the
+   maker's screenshots are exactly the game frame, nothing else. */
+body.shot #wrap { padding: 0; }
+body.shot #hint { display: none; }
+body.shot #game {
+  width: 1280px;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
